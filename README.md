@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <img width="100%" src="./assets/04-city.gif" alt="cyberpunk city banner" />
 
 <div align="center">
@@ -114,21 +113,3 @@ class Maulik:
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:E100FF,100:7F00FF&height=120&section=footer" />
 
 </div>
-=======
-## Hi there 👋
-
-<!--
-**MaulikSavaliya27/MaulikSavaliya27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
->>>>>>> 79b2a251ee38a5b2647c01d11542da7c9e140706
